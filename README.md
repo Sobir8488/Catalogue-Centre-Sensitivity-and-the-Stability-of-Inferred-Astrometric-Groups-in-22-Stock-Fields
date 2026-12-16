@@ -1,3 +1,4 @@
+[![DOI](https://zenodo.org/badge/github/1498998170.svg)](https://doi.org/10.5281/zenodo.25280621)
 # Catalogue-centre sensitivity in 22 Stock fields — reproducibility release candidate
 
 **Private review only. No DOI assigned and no public release or license grant authorized.** This package supports numerical verification and reproduction of the main Gaia DR3 calculation workflow of manuscript astronomy-4736385. It is not a new paper or a complete source-level validation of physical membership. Stock 9 and 22 are not in the main 22-field sample; STOCK ALL and MIMO163-BREAK are excluded.
