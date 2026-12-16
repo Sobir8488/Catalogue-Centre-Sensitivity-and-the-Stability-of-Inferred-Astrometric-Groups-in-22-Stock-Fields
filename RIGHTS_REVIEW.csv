@@ -1,0 +1,48 @@
+file,origin,rights_status,license_or_condition
+archives/RESULT_22FIELDS_64PAIRS.zip,Exact R22E research archive,REVIEW_REQUIRED,Mixed: Gaia-derived data and author code/outputs; catalogue rights and author approval required. Preserve original notices; no blanket relicensing.
+archives/RESULT_REFIT_22FIELDS_64DRAWS.zip,Exact R22E research archive,REVIEW_REQUIRED,Mixed: Gaia-derived data and author code/outputs; catalogue rights and author approval required. Preserve original notices; no blanket relicensing.
+archives/STOCK22_R21H3_FIX4_SOURCE_CANDIDATES.zip,Exact R22E research archive,REVIEW_REQUIRED,Mixed: Gaia-derived data and author code/outputs; catalogue rights and author approval required. Preserve original notices; no blanket relicensing.
+archives/STOCK22_R21H3_FIX5_EVIDENCE.zip,Exact R22E research archive,REVIEW_REQUIRED,Mixed: Gaia-derived data and author code/outputs; catalogue rights and author approval required. Preserve original notices; no blanket relicensing.
+archives/STOCK22_R21H3_FIX6A_EVIDENCE.zip,Exact R22E research archive,REVIEW_REQUIRED,Mixed: Gaia-derived data and author code/outputs; catalogue rights and author approval required. Preserve original notices; no blanket relicensing.
+archives/STOCK22_R21H3_FIX6B_EVIDENCE.zip,Exact R22E research archive,REVIEW_REQUIRED,Mixed: Gaia-derived data and author code/outputs; catalogue rights and author approval required. Preserve original notices; no blanket relicensing.
+archives/STOCK22_R21H3_PREFLIGHT_EVIDENCE.zip,Exact R22E research archive,REVIEW_REQUIRED,Mixed: Gaia-derived data and author code/outputs; catalogue rights and author approval required. Preserve original notices; no blanket relicensing.
+archives/STOCK22_R21H4A_EVIDENCE.zip,Exact R22E research archive,REVIEW_REQUIRED,Mixed: Gaia-derived data and author code/outputs; catalogue rights and author approval required. Preserve original notices; no blanket relicensing.
+archives/STOCK22_R21H4B5_AUDIT_EVIDENCE.zip,Exact R22E research archive,REVIEW_REQUIRED,Mixed: Gaia-derived data and author code/outputs; catalogue rights and author approval required. Preserve original notices; no blanket relicensing.
+archives/STOCK22_R21H4C1_EVIDENCE.zip,Exact R22E research archive,REVIEW_REQUIRED,Mixed: Gaia-derived data and author code/outputs; catalogue rights and author approval required. Preserve original notices; no blanket relicensing.
+archives/STOCK22_R21H4C3_AUDIT_EVIDENCE.zip,Exact R22E research archive,REVIEW_REQUIRED,Mixed: Gaia-derived data and author code/outputs; catalogue rights and author approval required. Preserve original notices; no blanket relicensing.
+summary_replay/MANIFEST_SHA256.csv,Exact R22G1 aggregate candidate,AUTHOR_APPROVAL_REQUIRED,Proposed author-owned output CC BY 4.0; code MIT only if approved; third-party terms retained.
+summary_replay/README.md,Exact R22G1 aggregate candidate,AUTHOR_APPROVAL_REQUIRED,Proposed author-owned output CC BY 4.0; code MIT only if approved; third-party terms retained.
+summary_replay/SUMMARY.json,Exact R22G1 aggregate candidate,AUTHOR_APPROVAL_REQUIRED,Proposed author-owned output CC BY 4.0; code MIT only if approved; third-party terms retained.
+summary_replay/deterministic.csv,Exact R22G1 aggregate candidate,AUTHOR_APPROVAL_REQUIRED,Proposed author-owned output CC BY 4.0; code MIT only if approved; third-party terms retained.
+summary_replay/refit.csv,Exact R22G1 aggregate candidate,AUTHOR_APPROVAL_REQUIRED,Proposed author-owned output CC BY 4.0; code MIT only if approved; third-party terms retained.
+summary_replay/requirements.txt,Exact R22G1 aggregate candidate,AUTHOR_APPROVAL_REQUIRED,Proposed author-owned output CC BY 4.0; code MIT only if approved; third-party terms retained.
+summary_replay/stochastic.csv,Exact R22G1 aggregate candidate,AUTHOR_APPROVAL_REQUIRED,Proposed author-owned output CC BY 4.0; code MIT only if approved; third-party terms retained.
+summary_replay/verify_summary.py,Exact R22G1 aggregate candidate,AUTHOR_APPROVAL_REQUIRED,Proposed author-owned output CC BY 4.0; code MIT only if approved; third-party terms retained.
+scripts/RUN_BLOCK.py,STOCK22_R21H3_FIX6B_EVIDENCE.zip,AUTHOR_APPROVAL_REQUIRED,"Proposed MIT, no license grant yet"
+scripts/RUN.py,STOCK22_R21H3_FIX6A_EVIDENCE.zip,AUTHOR_APPROVAL_REQUIRED,"Proposed MIT, no license grant yet"
+scripts/SEED_NULL_LOCAL.py,STOCK22_R21H4A_EVIDENCE.zip,AUTHOR_APPROVAL_REQUIRED,"Proposed MIT, no license grant yet"
+scripts/R21H4C1_REFIT_LOCAL.py,RESULT_REFIT_22FIELDS_64DRAWS.zip,AUTHOR_APPROVAL_REQUIRED,"Proposed MIT, no license grant yet"
+scripts/REFERENCE_RUN.py,STOCK22_R21H4A_EVIDENCE.zip,AUTHOR_APPROVAL_REQUIRED,"Proposed MIT, no license grant yet"
+archives/ANALYSIS_TABLES.zip,Selected R22D4 Overleaf data members (not template),CATALOGUE_RIGHTS_REVIEW_REQUIRED,Contains literature and catalogue-derived parameters; original data source terms apply.
+archives/FIXED_FIT_RECENTERING_44.csv,R22E,REVIEW_REQUIRED,Author-derived results and/or catalogue fields; verify provenance and scope before releasing.
+archives/FIXED_FIT_SUMMARY_2.csv,R22E,REVIEW_REQUIRED,Author-derived results and/or catalogue fields; verify provenance and scope before releasing.
+archives/HISTORICAL_OFFSET_CONDITIONED_4.csv,R22E,REVIEW_REQUIRED,Author-derived results and/or catalogue fields; verify provenance and scope before releasing.
+archives/HISTORICAL_STOCK_REVIEW_TABLE_22.csv,R22E,REVIEW_REQUIRED,Author-derived results and/or catalogue fields; verify provenance and scope before releasing.
+archives/HR24_APERTURE_SIZE_22.csv,R22E,REVIEW_REQUIRED,Author-derived results and/or catalogue fields; verify provenance and scope before releasing.
+archives/HR24_MATCHED_SIZE_SOURCE_18.csv,R22E,REVIEW_REQUIRED,Author-derived results and/or catalogue fields; verify provenance and scope before releasing.
+archives/HR24_SIZE_CORRELATIONS_5.csv,R22E,REVIEW_REQUIRED,Author-derived results and/or catalogue fields; verify provenance and scope before releasing.
+archives/ENVIRONMENT_RECORD.json,R22E,REVIEW_REQUIRED,Author-derived results and/or catalogue fields; verify provenance and scope before releasing.
+scripts/TARGETED_AUDIT.py,R22E code adapted only for data-only archive path and manifest,AUTHOR_APPROVAL_REQUIRED,"Proposed MIT, no license grant yet"
+scripts/SIZE_DIAGNOSTIC.py,R22E code adapted for data-only archive path and output-directory creation,AUTHOR_APPROVAL_REQUIRED,"Proposed MIT, no license grant yet"
+figure_replay/build_figures.py,R22F source extraction,REVIEW_REQUIRED,Code proposed MIT; data subject to author and HR24/Gaia terms; source-level historical comparison is not independent membership validation.
+figure_replay/restore_density_figure.py,R22F source extraction,REVIEW_REQUIRED,Code proposed MIT; data subject to author and HR24/Gaia terms; source-level historical comparison is not independent membership validation.
+figure_replay/data/INTEGRATED_SCIENTIFIC_TABLE_88.csv,R22F source extraction,REVIEW_REQUIRED,Code proposed MIT; data subject to author and HR24/Gaia terms; source-level historical comparison is not independent membership validation.
+figure_replay/data/FIELD_SUMMARY_22.csv,R22F source extraction,REVIEW_REQUIRED,Code proposed MIT; data subject to author and HR24/Gaia terms; source-level historical comparison is not independent membership validation.
+figure_replay/data/RADIUS_DIAGNOSTICS_44.csv,R22F source extraction,REVIEW_REQUIRED,Code proposed MIT; data subject to author and HR24/Gaia terms; source-level historical comparison is not independent membership validation.
+figure_replay/data/density_profile_sources.csv,R22F source extraction,REVIEW_REQUIRED,Code proposed MIT; data subject to author and HR24/Gaia terms; source-level historical comparison is not independent membership validation.
+requirements-reference.txt,R22G3 documentation/verification,AUTHOR_APPROVAL_REQUIRED,Proposed scope in LICENSE_SCOPE.md; no grant
+requirements-production-recorded.txt,R22G3 documentation/verification,AUTHOR_APPROVAL_REQUIRED,Proposed scope in LICENSE_SCOPE.md; no grant
+verify_package.py,R22G3 documentation/verification,AUTHOR_APPROVAL_REQUIRED,Proposed scope in LICENSE_SCOPE.md; no grant
+README.md,R22G3 documentation/verification,AUTHOR_APPROVAL_REQUIRED,Proposed scope in LICENSE_SCOPE.md; no grant
+LICENSE_SCOPE.md,R22G3 documentation/verification,AUTHOR_APPROVAL_REQUIRED,Proposed scope in LICENSE_SCOPE.md; no grant
+ZENODO_METADATA_DRAFT.json,R22G3 documentation/verification,AUTHOR_APPROVAL_REQUIRED,Proposed scope in LICENSE_SCOPE.md; no grant

@@ -1,0 +1,52 @@
+{
+  "stage": "R22G3_PRIVATE_RELEASE_CANDIDATE",
+  "source_staging_manifest": 27,
+  "freeze_manifest": 25,
+  "figure_source_manifest": 48,
+  "aggregate_manifest": 7,
+  "exact_research_archives": 11,
+  "exact_archive_manifest_rows": 1593,
+  "data_bridge_manifest_rows": 3,
+  "summary_replay": {
+    "deterministic_all_scales": 15,
+    "stochastic_valid": 5628,
+    "stochastic_raw_positive": 4573,
+    "stochastic_excess_positive": 3737,
+    "stochastic_corrected_positive": 1807,
+    "stochastic_det_corrected_positive": 948,
+    "stochastic_all_scale_medians": 4,
+    "refit_valid": 5632,
+    "refit_positive": 4154,
+    "refit_all_scale_medians": 17,
+    "positive_intervals": 21,
+    "negative_intervals": 4,
+    "zero_included_intervals": 63,
+    "all_scale_positive_intervals": 0,
+    "low_unique_ess": 282
+  },
+  "seed_preflight": "PASS_48_OF_48",
+  "refit_preflight": "PASS_107_OF_107_FROZEN_22_OF_22_LINUX_REFERENCE_SMOKE_MODE_NO_EXECUTE",
+  "targeted_tables_replay": {
+    "FIXED_FIT_SUMMARY_2.csv": 2,
+    "FIXED_FIT_RECENTERING_44.csv": 44,
+    "HISTORICAL_OFFSET_CONDITIONED_4.csv": 4,
+    "HR24_APERTURE_SIZE_22.csv": 22,
+    "HR24_SIZE_CORRELATIONS_5.csv": 5
+  },
+  "table_comparison_tolerance": {
+    "rtol": 1e-12,
+    "atol": 1e-12
+  },
+  "regenerated_figures": 7,
+  "figure_byte_identity": "NOT_TESTED",
+  "new_gmm_fits": 0,
+  "new_bootstrap_production_draws": 0,
+  "new_gaia_queries": 0,
+  "production_replay_this_stage": "NOT_RUN",
+  "license_clearance": "PENDING",
+  "public_doi": null,
+  "science_release": "HOLD",
+  "public_release": "NOT_AUTHORIZED",
+  "submission": "NO_GO",
+  "activation": "NO_GO"
+}

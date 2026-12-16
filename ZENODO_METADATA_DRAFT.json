@@ -1,0 +1,43 @@
+{
+  "title": "Catalogue-Centre Sensitivity and the Stability of Inferred Astrometric Groups in 22 Stock Fields: Gaia DR3 Reproducibility Evidence",
+  "version": "1.0 (proposed)",
+  "resource_type": "dataset",
+  "creators": [
+    {
+      "name": "Parmanova, Mekhrinisa",
+      "affiliation": "Ulugh Beg Astronomical Institute"
+    },
+    {
+      "name": "Burkhonov, Otabek",
+      "affiliation": "Ulugh Beg Astronomical Institute"
+    },
+    {
+      "name": "Khatamov, Jakhongir",
+      "affiliation": "Jizzakh State Pedagogical University"
+    },
+    {
+      "name": "Turaev, Sobir",
+      "affiliation": "Ulugh Beg Astronomical Institute"
+    },
+    {
+      "name": "Kurbanov, Khayotjon",
+      "affiliation": "Tashkent State Transport University"
+    },
+    {
+      "name": "Sultankhodjaeva, Gulnoza",
+      "affiliation": "Tashkent State Transport University"
+    }
+  ],
+  "description": "Candidate archive of recovered Gaia DR3 inputs, deterministic common-metric analysis, fixed-centre ten-restart calibration, paired refit bootstrap outputs and offline verification scripts for 22 historical Stock fields. Separate recorded execution environments; not complete original-byte or physical-membership validation. Mixed data and code rights require confirmation before release.",
+  "keywords": [
+    "Gaia DR3",
+    "Stock fields",
+    "Gaussian mixture models",
+    "bootstrap",
+    "reproducibility"
+  ],
+  "doi": null,
+  "license": null,
+  "metadata_author_confirmation_required": true,
+  "public_release_authorized": false
+}

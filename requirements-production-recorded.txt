@@ -1,0 +1,5 @@
+numpy==2.5.2
+pandas==3.0.5
+scikit-learn==1.9.1
+# Recorded Windows environment. Transitive versions were not fully captured.
+threadpoolctl
